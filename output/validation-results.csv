@@ -1,0 +1,4 @@
+Test ID,Test Case,Expected Result,Observed Result,Status
+T01,Normal Input,CSV should load successfully,525 records loaded,PASS
+T02,Missing Input,Missing file should be detected,File exists,FAIL
+T03,Negative Quantity,Negative quantity should be rejected,Negative quantity detected,PASS
